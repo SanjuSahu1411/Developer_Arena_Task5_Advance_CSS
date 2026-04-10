@@ -1,0 +1,88 @@
+
+:root {
+    --primary: #0077b6;
+    --secondary: #00b4d8;
+    --bg: #f8f9fa;
+    --text: #333;
+    --white: #fff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+}
+
+.header {
+    background: var(--primary);
+    color: var(--white);
+    padding: 15px 30px;
+}
+
+.header__link {
+    color: var(--white);
+    text-decoration: none;
+    position: relative;
+}
+
+.header__link::after {
+    content: "";
+    display: block;
+    height: 2px;
+    background: var(--secondary);
+    width: 0%;
+    transition: 0.3s;
+}
+
+.header__link:hover::after {
+    width: 100%;
+}
+
+.card {
+    background: var(--white);
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.card__image {
+    width: 120px;
+    border-radius: 50%;
+}
+
+.skills__item {
+    background: var(--secondary);
+    padding: 8px 15px;
+    border-radius: 20px;
+    color: white;
+}
+
+.form__btn {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.form__btn:hover {
+    background: var(--secondary);
+}
+
+/* Form Inputs */
+.form__input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: var(--primary);
+}
